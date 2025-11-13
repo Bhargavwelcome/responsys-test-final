@@ -10,6 +10,14 @@
   <h1>✅ Responsys Web Push / Visitor Test</h1>
   <p id="status">Loading...</p>
 
-  <script src="./wpIndex_min.js"></script>
+   <script>
+	 (function() {
+   var s = document.createElement('script');
+   s.setAttribute('id','rsyswpsdk');
+   s.setAttribute('src','https://api.pushio.com/webpush/sdk/wpIndex_min.js');
+   s.setAttribute('wpconfig','{"appserviceKey":"BE_QYsSpUjlPflz66YjLtxez2s8Gl2PC91Ox_QHuHSWUOZLrYbrBmhZiuYBbLLLYGw-YsKpoq7Q0WdY74kfNIqY=","apiKey":"ABEOzqUHvCM5ly5OJxkX7p6YY","accountToken":"ABElKaqpK-3l_zDeOp-XArlkg","appver":"0.0.0","apiHost":"https://abr16c0-webpush.oraclersys.com","lazy":false}');
+   document.head.appendChild(s);
+})();
+ </script>
 </body>
 </html>
